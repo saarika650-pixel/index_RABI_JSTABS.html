@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> MIMAROPA </title>
+<style>
+body { font-family: Cambria;
+       background-color: #B0D1F6; }
+  h2 { text-align: center;}
+
+/* Style the tab */
+.tab { 
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #16A2E8;
+    border: 2px solid #7A7F84; }
+
+/* Style the buttons inside the tab */
+.tab button {
+    background-color: inherit;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 10px;
+    font-size: 18px;
+    transition: background-color 0.3s, color 0.3s;
+    flex-grow: 1;
+    text-align: center;}
+
+/* Change background color of buttons on hover */
+.tab button:hover {
+  background-color: #066EA4;
+  color: white; }
+
+/* Create an active/current tablink class */
+.tab button.active {
+  background-color: #ccc; }
+
+/* Style the tab content */
+.tabcontent {
+  display: none;
+  padding: 6px 12px;
+  border: 2px solid #7A7F84;
+  border-top: none; }
+</style>
+</head>
+
+<body>
+<h2>The Provinces of MIMAROPA</h2>
+
+<div class="tab">
+  <button class="tablinks" onclick="openProv(event, 'Mindoro')">Mindoro</button>
+  <button class="tablinks" onclick="openProv(event, 'Marinduque')">Marinduque</button>
+  <button class="tablinks" onclick="openProv(event, 'Romblon')">Romblon</button>
+  <button class="tablinks" onclick="openProv(event, 'Palawan')">Palawan</button>
+</div>
+
+```
+<div id="Mindoro" class="tabcontent">
+<h3>Mindoro (Occidental and Oriental)</h3>
+<p>The seventh largest island and the most populous island in the Philippines with a total land area of 10,571 km2 (4,082 sq mi) and a population of 1,408,454 as of 2020 census. It is located off the southwestern coast of Luzon and northeast of Palawan. Mindoro is divided into two provinces: Occidental Mindoro and Oriental Mindoro. San Jose is the largest settlement on the island with a total population of 143,430 inhabitants as of 2015. </p>
+<p>The economy of Mindoro is largely based on agriculture. Product consist of a wide variety of fruits, such as citrus, bananas, lanzones, rambutan and coconuts; grains (rice and corn); sugarcane, peanuts, fish (catfish, milkfish and tilapia), livestock and poultry.</p>
+</div>
+
+<div id="Marinduque" class="tabcontent">
+<h3>Marinduque</h3>
+<p>An island province in the Philippines located in Southwestern Tagalog Region or Mimaropa. It lies between Tayabas Bay to the north and Sibuyan Sea to the south. It is west of the Bondoc Peninsula of Quezon province, east of Mindoro island, and north of the island province of Romblon. Some parts of the Verde Island Passage, the center of world’s marine shore fish biodiversity and a protected marine area, are also within Marinduque’s provincial waters.</p>
+<p>The province of Marinduque was ranked number 1 by the Philippine National Police and Philippine Security Forces as the 2013 Most Peaceful Province of the country due to its low crime rate statistics alternatively ranking with the province of Batanes yearly. Furthermore, for almost 200 years, the province is home to one of the oldest religious festivals of the country, the Moriones celebrated annually every Holy Week.</p>
+</div>
+
+<div id="Romblon" class="tabcontent">
+<h3>Romblon</h3>
+<p>An archipelagic province of the Philippines located in the Mimaropa region. The main islands include Tablas, the largest, which covers nine municipalities; Sibuyan with three towns; and the municipality and the island municipality of Corcuera, Banton, Concepcion, San Jose, and the municipality of the same name (which also serves as the capital). The province lies south of Marinduque and Quezon, east of Oriental Mindoro, north of Aklan and Capiz, and west of Masbate. According to the 2020 census, it has a total population of 308,985.</p>
+<p>Romblon is strategically located at the center of the Philippine archipelago. Geographically part of the Visayas, it is composed of three major islands (Tablas, Sibuyan and Romblon) and 17 smaller islands. It is surrounded by deep waters, and is bounded by Masbate in the east, Mindoro in the west, Marinduque in the north and Panay in the south.</p>
+</div>
+
+<div id="Palawan" class="tabcontent">
+<h3>Palawan</h3>
+<p>An archipelagic province of the Philippines that is located in the region of Mimaropa. It is the largest province in the country in terms of total area of 14,649.73 km2 (5,656.29 sq mi). The capital city is Puerto Princesa. Palawan was the last frontier of the Philippines.</p>
+<p>Palawan island lies between Mindoro island in the northeast and Borneo island in the southwest. It stretches southwest in the South China Sea and northeast in the Sulu Sea. The province is named after its largest island, Palawan island (09°30′N 118°30′E), measuring 450 kilometers (280 mi) long, and 50 kilometers (31 mi) wide.</p>
+</div>
+
+<script>
+function openProv(evt, provName) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  
